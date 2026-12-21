@@ -20,6 +20,10 @@ In this fan remake, she trades the mic for a laptop. She types while you work in
 
 She also has a look for when you ask Codex to fix one typo and it changes 47 files.
 
+🍀 Claudia brings you good luck when sampling from an LLM. Same prompt, same temperature, luckier tokens.
+
+Українською її звати Клавдія, вона допомагає семплити найкращі токени.
+
 <p align="center">
   <img src="./preview.gif" width="660" alt="Claudia showing all nine Codex reactions, including typing, waving, and frowning">
 </p>
