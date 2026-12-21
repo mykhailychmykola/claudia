@@ -14,7 +14,9 @@ Computer vision had Lenna. Vibe coding has **Claudia**.
 
 Don’t know who Lenna is? [Read about her on Wikipedia](https://en.wikipedia.org/wiki/Lenna).
 
-Claudia is a little desktop pet for Codex. She types while you work and waves hello.
+And Claudia? [Claudia by anabology](https://claudia.gallery/claudia/) is the AI pop singer who made her debut in *Escape Velocity*.
+
+In this fan remake, she trades the mic for a laptop. She types while you work in Codex and waves hello.
 
 She also has a look for when you ask Codex to fix one typo and it changes 47 files.
 
