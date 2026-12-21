@@ -1,6 +1,6 @@
-# Lena Remake
+# Lenna Remake
 
-Computer vision had Lena. Vibe coding has **Claudia**.
+Computer vision had Lenna. Vibe coding has **Claudia**.
 
 <p align="center">
   <a href="https://en.wikipedia.org/wiki/File:Lenna_(test_image).png">
@@ -11,6 +11,8 @@ Computer vision had Lena. Vibe coding has **Claudia**.
   <br>
   <sub>Lenna · Photo by Dwight Hooker · <a href="https://en.wikipedia.org/wiki/File:Lenna_(test_image).png">Image source and credits</a></sub>
 </p>
+
+Don’t know who Lenna is? [Read about her on Wikipedia](https://en.wikipedia.org/wiki/Lenna).
 
 Claudia is a little desktop pet for Codex. She types while you work and waves hello.
 
