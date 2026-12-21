@@ -1,6 +1,6 @@
 # Lenna Remake
 
-Computer vision had Lenna. Vibe coding has **Claudia**.
+Computer vision community had Lenna. Vibe coding community has **Claudia**.
 
 <p align="center">
   <a href="https://en.wikipedia.org/wiki/File:Lenna_(test_image).png">
